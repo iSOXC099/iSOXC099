@@ -1,104 +1,43 @@
-## Hi there 👋
-# 💗 Withyou — A Little Piece of Love
+<div align="center">
 
-<p align="center">
-  <i>"Some feelings deserve more than just a message."</i>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:111827,100:1D4ED8&height=220&section=header&text=HANN&fontSize=56&fontColor=F0F6FC&fontAlignY=38&desc=iSOXC099%20%2F%20DEVELOPER%20%26%20DIGITAL%20DESIGNER&descAlignY=58&descSize=15&animation=fadeIn" width="100%" />
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=true&width=600&height=45&lines=Frontend+Development;UI+%2F+Visual+Design;Building+Digital+Experiences" alt="Typing SVG" />
+</a>
+
+<br />
+
+<p>
+  <a href="https://github.com/iSOXC099">
+    <img src="https://img.shields.io/badge/GitHub-iSOXC099-161B22?style=flat-square&logo=github&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/foundhann">
+    <img src="https://img.shields.io/badge/Instagram-foundhann-161B22?style=flat-square&logo=instagram&logoColor=E4405F" />
+  </a>
 </p>
 
-<p align="center">
-  An interactive romantic website made with love, designed to turn a simple anniversary message, confession, or surprise into a memorable digital experience.
-</p>
-
-<p align="center">
-  <a href="https://github.com/iSOXC099/iSOXC099">Repository</a> •
-  <a href="https://github.com/iSOXC099/iSOXC099/blob/7fb9fdceaa7280a647aadd2d208895d399b5c6cf/Withyou.html">View Website</a>
-</p>
+</div>
 
 ---
 
-## 💌 About the Project
+## / ABOUT ME
 
-**Withyou** is a romantic interactive website created to express love, affection, and appreciation in a more personal and unconventional way.
+Hi, I'm **Hann**, known online as **iSOXC099**.
 
-Instead of sending an ordinary text message or giving a traditional greeting card, Withyou transforms heartfelt words into a small digital experience filled with animations, music, and interactive elements.
+I'm interested in frontend development and digital design, with a focus on creating clean interfaces and meaningful digital experiences.
 
-Whether it's for an anniversary, a romantic confession, a birthday surprise, or simply a reminder that someone is special, Withyou is made to deliver emotions through the web.
+I enjoy combining technical implementation with visual creativity — from building websites with code to exploring layouts and visual systems in design tools.
 
-Because sometimes, a little surprise coded with love means everything. ❤️
-
-## ✨ Features
-
-- 🎁 **Interactive Gift Opening** — Start the experience by opening a virtual gift.
-- 💌 **Romantic Messages** — Reveal heartfelt messages through an interactive storytelling experience.
-- ⌨️ **Typing Animation** — Display messages with a charming typewriter effect.
-- 💖 **Floating Hearts** — Add a romantic atmosphere with animated hearts.
-- 🎨 **Cute Visual Elements** — Enjoy wallpapers, animated stickers, and romantic typography.
-- 🎵 **Background Music** — Enhance the experience with a personal soundtrack.
-- 📅 **Automatic Date Display** — Show the current date as part of the special moment.
-- 💬 **Interactive Reply** — Allow the recipient to respond through a personalized WhatsApp message.
-- 📱 **Responsive Layout** — Designed with viewport settings for mobile-friendly viewing.
-
-## 🛠️ Built With
-
-| Technology | Purpose |
-|---|---|
-| HTML5 | Website structure and content |
-| CSS3 | Styling, visual effects, and animations |
-| JavaScript | Interactive behavior and dynamic content |
-| SweetAlert2 | Interactive popup dialogs |
-| TypeIt | Typing text animations |
-| Font Awesome | Icons and visual elements |
-| Google Fonts | Romantic and expressive typography |
-
-## 🎀 Make It Yours
-
-This project is designed to be personalized for someone special.
-
-You can customize:
-
-- The recipient's name and greeting
-- Anniversary or confession messages
-- Romantic quotes and personal memories
-- Background wallpaper and animated stickers
-- Background music
-- Final message and WhatsApp reply
-
-Make it personal. Make it meaningful. Make it yours.
-
-## 🚀 Getting Started
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/iSOXC099/iSOXC099.git
-```
-
-### 2. Open the Project
-
-Navigate to the project directory and open `Withyou.html` in your browser.
-
-Alternatively, use Visual Studio Code with the Live Server extension for local development.
-
-### 3. Customize the Website
-
-Edit the HTML content to replace the default messages with your own personal words.
-
-You can also customize the audio, wallpaper, stickers, and other visual elements directly in the source code.
-
-### 4. Share the Surprise
-
-Host the website using GitHub Pages or another static hosting service, then share the link with someone special.
-
-## 🎯 Purpose
-
-This project was created to explore how simple web technologies can be used to express emotions in a creative and meaningful way.
-
-It is a personal project that combines coding, creativity, and affection into one small digital gift.
-
-## 💖 A Note
-
-Not every love story needs a grand gesture.
-
-Sometimes, all it takes is a website, a few honest words, and someone worth making it for.
-
-Made with love by **Hann (iSOXC099)**.
+```js
+const hann = {
+    alias: "iSOXC099",
+    interests: [
+        "Frontend Development",
+        "UI / Visual Design",
+        "Creative Web Experiences"
+    ],
+    languages: ["HTML", "CSS", "JavaScript", "Java"],
+    designTools: ["Figma", "Canva"],
+    currentlyLearning: "Always something new."
+};
