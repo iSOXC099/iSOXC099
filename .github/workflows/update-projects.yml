@@ -1,29 +1,73 @@
-
-name: Refresh Profile Projects
+name: Refresh Profile and Deploy Site
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 2 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - "profile-site/**"
+      - "tools/project-scanner/**"
+      - ".github/workflows/update-projects.yml"
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "profile-pages"
+  cancel-in-progress: true
 
 jobs:
-  update:
+  build-and-deploy:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Update projects
-        run: python scripts/update_projects.py
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
 
-      - name: Commit changes
+      - name: Generate project archive with Java
+        env:
+          GITHUB_USERNAME: iSOXC099
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: >
+          mvn -B -f tools/project-scanner/pom.xml
+          compile exec:java
+          -Dexec.args="$GITHUB_WORKSPACE/README.md $GITHUB_WORKSPACE/profile-site/data/projects.json"
+
+      - name: Commit refreshed project data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git diff --cached --quiet || git commit -m "chore: refresh profile projects"
-          git push
+          git add README.md profile-site/data/projects.json
+          if git diff --cached --quiet; then
+            echo "No project changes to commit."
+          else
+            git commit -m "chore: refresh profile project archive"
+            git push
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: profile-site
+
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v4
